@@ -10,4 +10,4 @@ but wait a second does this command will still work if close the terminal window
 
 This got me problem when I use that command on my server (back than I know nothing about fork/child process) , but after googling the issue I come around to this solution `nohup` 
 
->nohup -i input.mp4 c:a copy -c:v x265   >/dev/null 2>/dev/null & 
+>nohup ffmpeg -i input.mp4 c:a copy -c:v x265   >/dev/null 2>/dev/null & 
